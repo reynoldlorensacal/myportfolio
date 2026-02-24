@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>About Me • Reynold Lorens Acal</title>
+  <meta name="description" content="Portfolio of Reynold Lorens Acal"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img src="assets/logo.svg" alt="Logo" width="28" height="28"/>
+        <span>RL Acal</span>
+      </a>
+      <div style="display:flex; align-items:center; gap:.5rem;">
+        <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme"><span class="icon">🌙</span></button>
+        <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="collection.html">Collection / Hobbies</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <h1 class="reveal">About Me</h1>
+        <p class="text-muted reveal">A brief introduction and what drives me.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container grid">
+        <div class="col-4 profile-card reveal">
+          <img src="assets/me/ako.jpg" alt="Profile placeholder" style="width:100%; height: auto; border-radius: 12px;"/>
+          <h3 style="margin:.6rem 0 .2rem;">Reynold Lorens Acal</h3>
+          <p class="text-muted">Quezon City, PH</p>
+          <div style="margin-top:.6rem;">
+            <span class="tag">#growth</span>
+            <span class="tag">#family</span>
+            <span class="tag">#curiosity</span>
+          </div>
+        </div>
+        <div class="col-8 info-card reveal" style="grid-column: span 8;">
+          <h2>Hello! 👋</h2>
+          <p>I’m Reynold, and this space is a small window into my life—who I am, where I’ve learned, the family that keeps me centered, and the interests that keep me moving.</p>
+          <p>Outside of work and study, I enjoy exploring new skills and collecting meaningful experiences. I value consistency, learning, and connection.</p>
+          <div style="margin-top:1rem;">
+            <strong>Skills & Interests</strong>
+            <div>
+              <span class="tag">Communication</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Organization</span>
+              <span class="tag">Hobbies & Collecting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container inner">
+      <small>© 2026 Reynold Lorens Acal — All rights reserved.</small>
+      <div class="social">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
